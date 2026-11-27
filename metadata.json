@@ -1,0 +1,6 @@
+{
+  "name": "LUNORA",
+  "description": "منصة إبداعية واكتشاف بصري خاصة للفتيات — قصص، لوحات إلهام، وخصوصية عالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
